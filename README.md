@@ -337,9 +337,7 @@ The immediate focus is to move from a working prototype toward a publicly access
 
 * Accepted into the **NTU Student Entrepreneurship Programme (SEP)**
 * Awarded **SGD $3,000 SEP Grant**
-* Developed the first working Navis AI visual guidance prototype
-* Set up Apple App Store and Google Play developer accounts
-* Started building three apps for launch by end of November 2026
+
 
 ---
 

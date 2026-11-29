@@ -267,6 +267,20 @@ It is to help people **understand what they are doing and become capable of doin
 
 ---
 
+# Latest Update (November 2026)
+
+* Purchased developer accounts for iOS (Apple) and Android (Google Play)
+* Building three apps for launch by the end of November 2026: [Ice Kachang](https://github.com/boboongy/icekachang), [Demolish Doomscroll](https://github.com/boboongy/demolish-doomscroll) and [Collectors Gallery](https://github.com/boboongy/collectors-gallery)
+* Overall branding and name are still being decided
+* Marketing will be a major focus going forward
+* The goal is to grow this venture into a **creative tech studio**, not just an app startup
+
+Watch the [November 2026 progress video](https://youtu.be/omUw6ZcVRFs).
+
+See [Progress Report #4](progress/report-04-nov-2026.md) for details. More in the next update.
+
+---
+
 # About
 
 Navis AI is an independent project founded by **Alicia Ong** during the **NTU Student Entrepreneurship Programme (SEP)**.
@@ -288,14 +302,18 @@ Navis AI is currently focused on validating its smartphone-based visual guidance
 
 ### Expenditure to Date
 
-| Item            | Cost (SGD) |
-| --------------- | ---------: |
-| Claude Pro      |       $150 |
-| **Total Spent** |   **$150** |
+| Item                                 | Cost (SGD) |
+| ------------------------------------ | ---------: |
+| Claude Pro                           |    $150.00 |
+| Apple Developer Program              |    $150.70 |
+| Google Play Console (US$25, approx.) |     $32.50 |
+| **Total Spent**                      | **$333.20** |
+
+*Google Play fee was charged in USD (US$25); the SGD figure is an approximate conversion.*
 
 ### Remaining Budget
 
-**SGD $2,850**
+**SGD $2,666.80**
 
 ### Planned Expenditure
 
@@ -320,6 +338,8 @@ The immediate focus is to move from a working prototype toward a publicly access
 * Accepted into the **NTU Student Entrepreneurship Programme (SEP)**
 * Awarded **SGD $3,000 SEP Grant**
 * Developed the first working Navis AI visual guidance prototype
+* Set up Apple App Store and Google Play developer accounts
+* Started building three apps for launch by end of November 2026
 
 ---
 
@@ -353,6 +373,7 @@ Building Navis AI around the idea that technology should help people learn by do
 * [Progress Report #1 — May 2026](progress/report-01-may-2026.md)
 * [Progress Report #2 — July 2026](progress/report-02-jul-2026.md)
 * [Progress Report #3 — September 2026](progress/report-03-sept-2026.md)
+* [Progress Report #4 — November 2026](progress/report-04-nov-2026.md)
 
 ---
 

@@ -118,3 +118,9 @@ With several apps launching close together, getting them in front of users is as
 * Plan and run marketing for each launch
 
 More to come in the next update.
+
+---
+
+## Progress Video
+
+(https://youtu.be/omUw6ZcVRFs)

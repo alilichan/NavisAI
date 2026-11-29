@@ -275,6 +275,8 @@ It is to help people **understand what they are doing and become capable of doin
 * Marketing will be a major focus going forward
 * The goal is to grow this venture into a **creative tech studio**, not just an app startup
 
+Watch the [November 2026 progress video](https://youtu.be/omUw6ZcVRFs).
+
 See [Progress Report #4](progress/report-04-nov-2026.md) for details. More in the next update.
 
 ---
